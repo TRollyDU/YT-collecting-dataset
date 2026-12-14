@@ -2,6 +2,8 @@
 
 Công cụ Windows thu thập ảnh **hươu/nai** và **ngựa** từ video được phép sử dụng. MegaDetector tìm con vật, SpeciesNet dự đoán loài. Tool lưu ảnh cắt vuông và bản PNG RGB 32×32 cùng tên gốc để đối chiếu.
 
+Xem [Hướng dẫn thu hoạch ảnh](HUONG_DAN_THU_HOACH.md) để chọn ảnh cho bốn lớp, chuẩn hóa ảnh 32×32, kiểm tra nhãn và đóng gói dữ liệu. Khi đối chiếu, lưu ý tool có thể dịch tâm hoặc giảm kích thước khung cắt khi thiếu biên. Hướng dẫn gốc yêu cầu khung cắt đặt tại tâm con vật với cạnh bằng 2,5 lần cạnh dài của khung bao.
+
 ## Cài đặt
 
 Dùng PowerShell trên Windows, Git, [uv](https://docs.astral.sh/uv/) và Python 3.12. Cài Node.js nếu sử dụng phần tải YouTube. Worker tự tạm dừng khi ổ lưu dữ liệu còn dưới 20 GiB.
